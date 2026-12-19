@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> Vector Eye </title>
+    <style>
+    body{
+        background-color: rgb(165, 204, 107)};
+        
+    </style>
+</head>
+
+<body>
+    <h1 style="text-align: center;  border: 2px solid rgb(0, 0, 0);
+  padding: 15px 25px; background-color: rgba(255, 252, 252, 0.7); width: fit-content; margin: 20px auto;
+  border-radius: 8px; margin-bottom: px;">
+  <u> 
+    Vector Eye
+</u>
+</h1>
+
+<img src="Images/Vector-Eye.png" alt="Description" Class="centerimg">
+<style>
+    .centerimg{
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        max-width: 45%;
+    height: auto;
+    }
+</style>
+<h2>
+ For this eye, I chose the emotion sadness. The picture shows an eye crying, with its eyelid shut a little. I chose the eye color to be the complement to the tears near it and the teardrops. I chose the eyebrow to be dotted lines because I didn't want to put a direction to the eye, ex. Adding the lacrimal caruncle (the red thing near the bridge of your nose) as the eyebrow in the picture doesn't represent the eyebrow everyone has when they are sad; you could cry when you are angry. It also adds a little more mystery to the photo rather than trying to form a face. The tears use a width profile of 2 to show how “unstable” a teardrop is (because of surface tension), with different line thickness at different parts of the tear. To form these tears, I have united a triangle shape with a circle to create the “motion” of it falling. To form the eye, I created 4 anchor points and linked them together to create the general shape of an eye, divided the iris to remove the bottom part of the circle where the eye closes, and added another circle for the pupil.
+</h2>
+<h2><a hreF="Home-Page"> 
+    Back
+</h2></a>
+
+   
+    
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> Cropping </title>
+    <style>
+    body{
+        background-color: rgb(165, 204, 107)};
+        
+    </style>
+</head>
+
+<body>
+    <h1 style="text-align: center;  border: 2px solid rgb(0, 0, 0);
+  padding: 15px 25px; background-color: rgba(255, 252, 252, 0.7); width: fit-content; margin: 20px auto;
+  border-radius: 8px; margin-bottom: px;">
+  <u> 
+    Cropping
+</u>
+</h1>
+
+<img src="Images/1920x1080.jpg" alt="Description" Class="small-png"><img src="Images/5'x7'.jpg" alt="Description" Class="small-png">
+<style>
+  .small-png {
+    max-width: 45%;
+    height: auto;
+  }
+</style>
+<h2>
+In these photos I choose to take a picture of a street and a theater to experiment with lighting and graininess. Using the camera we changed the Aperature and the ISO to create a more grainy photo on the right side mean while on the left side since these vehicles were moving, we had to adjust the shutterspeed to capture the vehicles without leaving them a blur. For the left you also had to a higher ISO because there were so many lights and to reduce blur on the vehicles despite it being nighttime in the background.
+ 
+</h2>
+<h2><a hreF="Home-Page"> 
+    Back
+</h2></a>
+
+   
+    
+</body>
+</html>

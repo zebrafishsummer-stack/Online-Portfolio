@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> Illustrated Environment </title>
+    <style>
+    body{
+        background-color: rgb(165, 204, 107)};
+        
+    </style>
+</head>
+
+<body>
+    <h1 style="text-align: center;  border: 2px solid rgb(0, 0, 0);
+  padding: 15px 25px; background-color: rgba(255, 252, 252, 0.7); width: fit-content; margin: 20px auto;
+  border-radius: 8px; margin-bottom: px;">
+  <u> 
+    Illustrated Environment
+</u>
+</h1>
+
+<img src="Images/IllustratedEnv.png" alt="Description" Class="small-png">
+<style>
+  .small-png {
+    max-width: 100%;
+    height: auto;
+  }
+</style>
+<h2>
+I chose this desert environment because I found that it is an environment with many of the same colors but different shades, and simplifying these colors to just 3 and being able to reuse some colors seemed cool to me. To create a sort of gradient, I attempted to use a half-tone technique to gradient blue into the sky all the way to white as we reach the horizon line. With this half-tone technique, I started with a pure square and used circles with different sizes and different spacing to attempt to transition into the white. The mountain in the back is being overlapped by the “oversand,” which is a layer I created to go over the lighter parts of the sand so it can overlap what is in the shadow, which will take on the deeper color of the mountain in the background. I could have used a different technique to draw the lines in the sand, but I decided to do it by hand and work on every other line rather than every single line, which would have taken a while. I did attempt to change the original image with Image Trace and turn it into line art, but it only converted the shadows into lines, which was not what I was looking for, and it did not accurately trace the lines but rather turned the original image more cartoonish than keeping it sharp like I wanted. To choose the colors, I wanted to reuse one color twice, which was taken from a bright part of the mountain, and this was also translated into the shadow’s color. 
+</h2>
+<h2><a hreF="Home-Page"> 
+    Back
+</h2></a>
+
+   
+    
+</body>
+</html>
